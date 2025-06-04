@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Patent Identification System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden; /* Prevent horizontal scrollbar from slide transitions */
+        }
+
+        .presentation-container {
+            width: 90%;
+            max-width: 1000px;
+            background-color: #fff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .slide {
+            padding: 40px 50px;
+            min-height: 500px; /* Adjust as needed */
+            display: none; /* Initially hide all slides */
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .slide.active {
+            display: flex; /* Show active slide */
+        }
+
+        .slide:last-child {
+            border-bottom: none;
+        }
+
+        .slide h1 {
+            font-size: 2.8em;
+            color: #005A9C; /* A deep blue */
+            margin-bottom: 20px;
+        }
+
+        .slide h2 {
+            font-size: 1.8em;
+            color: #0078D4; /* A lighter blue */
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+        
+        .slide h3 {
+            font-size: 1.4em;
+            color: #005A9C;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .slide p {
+            font-size: 1.1em;
+            line-height: 1.7;
+            color: #555;
+            max-width: 700px;
+            margin-bottom: 20px;
+        }
+        
+        .slide .subtitle {
+            font-size: 1.3em;
+            color: #4A4A4A;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .slide ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .slide ul li {
+            font-size: 1.05em;
+            color: #333;
+            padding: 12px 0 12px 35px;
+            position: relative;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+        
+        .slide ul li:last-child {
+            border-bottom: none;
+        }
+
+        .slide ul li::before {
+            content: '✓'; /* Checkmark icon */
+            position: absolute;
+            left: 0;
+            top: 12px;
+            color: #28a745; /* Green */
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        .icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+            color: #0078D4;
+        }
+
+        .highlight {
+            color: #0078D4;
+            font-weight: bold;
+        }
+        
+        .source-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .source-item {
+            background-color: #e9f5ff;
+            color: #005A9C;
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-size: 0.95em;
+            font-weight: 500;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background-color: #005A9C;
+        }
+
+        .nav-button {
+            background-color: #fff;
+            color: #005A9C;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-button:hover {
+            background-color: #0078D4;
+            color: #fff;
+        }
+        
+        .nav-button:disabled {
+            background-color: #ccc;
+            color: #888;
+            cursor: not-allowed;
+        }
+        
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 800px;
+            margin-top: 20px;
+        }
+
+        .grid-item {
+            background-color: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: left;
+        }
+        
+        .grid-item h4 {
+            color: #005A9C;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+        }
+        
+        .grid-item p {
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .emoji-icon {
+            font-size: 1.5em;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="presentation-container">
+        <div class="slide active" id="slide1">
+            <div class="icon">🎯</div>
+            <h1>Unlocking True Patent Value</h1>
+            <p class="subtitle">The Automated Core Patent Identification System</p>
+            <p>Streamlining the way we identify commercially critical U.S. patents for FDA-approved drugs.</p>
+        </div>
+
+        <div class="slide" id="slide2">
+            <div class="icon">🧩</div>
+            <h2>The Challenge: Information Overload</h2>
+            <p>For any FDA-approved drug, dozens, sometimes hundreds, of patents can exist. Manually sifting through this complex web to find the <span class="highlight">truly critical 3-6 patents</span> is slow, resource-intensive, and prone to inconsistencies.</p>
+            <p>How do we pinpoint the patents that genuinely drive commercial success and market exclusivity?</p>
+        </div>
+
+        <div class="slide" id="slide3">
+            <div class="icon">✨</div>
+            <h2>Our Solution: Automated Intelligence</h2>
+            <p>We are building an <span class="highlight">automated, data-driven system</span> to systematically identify and rank these "core" patents. </p>
+            <p>Think of it as a sophisticated detective, meticulously piecing together clues from diverse, high-value data sources to reveal the intellectual property that matters most.</p>
+        </div>
+
+        <div class="slide" id="slide4">
+            <h2>What Makes a Patent "Core"?</h2>
+            <p>A core patent isn't just listed; it broadcasts its importance through multiple strong signals:</p>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">🛡️</span>Regulatory Armor</h4>
+                    <p>Strong FDA Orange/Purple Book listings (DS/DP), Patent Term Extensions (PTEs).</p>
+                </div>
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">📢</span>Company Spotlight (SEC)</h4>
+                    <p>Highlighted in financial reports (10-Ks) as vital for business, IP, or risk factors.</p>
+                </div>
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">💪</span>Inherent Strength</h4>
+                    <p>Claims covering drug composition/formulation, early priority, strong remaining term.</p>
+                </div>
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">⚔️</span>Market Battle-Tested</h4>
+                    <p>Actively defended in litigation or validated through PTAB challenges.</p>
+                </div>
+                 <div class="grid-item">
+                    <h4><span class="emoji-icon">🌍</span>Global Ambition</h4>
+                    <p>Indicated by a broad international patent family.</p>
+                </div>
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">💊</span>Direct Drug Link</h4>
+                    <p>Clear connection to the drug's approved uses and formulation via label analysis.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide5">
+            <h2>How It Works: Multi-Lens Approach</h2>
+            <h3>Part 1: The Data Fusion Hub <span class="emoji-icon">🔗</span></h3>
+            <p>Our system doesn't rely on a single viewpoint. It automatically integrates intelligence from a wide array of sources:</p>
+            <div class="source-list">
+                <span class="source-item">FDA Orange Book</span>
+                <span class="source-item">FDA Purple Book</span>
+                <span class="source-item">Drug Labels (DailyMed)</span>
+                <span class="source-item">SEC Filings (EDGAR)</span>
+                <span class="source-item">USPTO Bulk Data</span>
+                <span class="source-item">PTAB Challenge Data</span>
+                <span class="source-item">District Court Litigation</span>
+                <span class="source-item">ESPACENet (Intl. Data)</span>
+            </div>
+        </div>
+
+        <div class="slide" id="slide6">
+             <h2>How It Works: Multi-Lens Approach</h2>
+            <h3>Part 2: Intelligent Analysis Layers <span class="emoji-icon">🧠</span></h3>
+             <div class="grid-container">
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">🔍</span>SEC Sleuth</h4>
+                    <p>Uniquely scans company filings for how patents are described – identifying terms like "critical," "material," "revenue," or "risk."</p>
+                </div>
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">🌳</span>Family Tree Mapping</h4>
+                    <p>Reconstructs U.S. patent families to identify parent patents and understand portfolio strategies (e.g., terminal disclaimers).</p>
+                </div>
+                <div class="grid-item">
+                    <h4><span class="emoji-icon">🔬</span>Drug Contextualization</h4>
+                    <p>Matches patents to the drug's specific approved uses and formulations using FDA label information.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide7">
+            <h2>How It Works: Multi-Lens Approach</h2>
+            <h3>Part 3: Sophisticated Scoring & Ranking <span class="emoji-icon">📊</span></h3>
+            <p>Each patent candidate is evaluated across <span class="highlight">~25 distinct features</span>, grouped into five weighted categories:</p>
+            <ul>
+                <li><span class="emoji-icon">🛡️</span>Regulatory Protection</li>
+                <li><span class="emoji-icon">📢</span>SEC Commercial Emphasis</li>
+                <li><span class="emoji-icon">💪</span>Patent Characteristics (strength, term)</li>
+                <li><span class="emoji-icon">👨‍👩‍👧‍👦</span>Family & Portfolio Position</li>
+                <li><span class="emoji-icon">⚔️</span>Market Validation (litigation, challenges)</li>
+            </ul>
+            <p>Our algorithm calculates a final "criticality score," with <span class="highlight">weights adapting</span> based on drug type (small molecule, biologic, pre-approval).</p>
+        </div>
+
+        <div class="slide" id="slide8">
+            <div class="icon">🚀</div>
+            <h2>Our Competitive Edge</h2>
+            <ul>
+                <li><span class="emoji-icon">🎯</span><span class="highlight">SEC Intelligence Unleashed:</span> Goes beyond standard listings to tap into what companies themselves deem critical.</li>
+                <li><span class="emoji-icon">🔗</span><span class="highlight">Multi-Source Triangulation:</span> Robust cross-validation reduces bias and uncovers hidden gems.</li>
+                <li><span class="emoji-icon">⚙️</span><span class="highlight">Dynamic & Adaptive:</span> Scoring adjusts for different drug types and data availability.</li>
+                <li><span class="emoji-icon">🤖</span><span class="highlight">Fully Automated:</span> Designed for speed, consistency, and scalability.</li>
+            </ul>
+        </div>
+
+        <div class="slide" id="slide9">
+            <div class="icon">📄</div>
+            <h2>The Output: Actionable Intelligence</h2>
+            <p>The system delivers a clear, concise report for each drug, highlighting:</p>
+            <ul>
+                <li>The <span class="highlight">top 3-6 core patents</span>, ranked by criticality.</li>
+                <li>A detailed breakdown of <span class="highlight">why each patent is core</span> (component scores, supporting evidence from sources like SEC filings).</li>
+                <li>A <span class="highlight">confidence level</span> for each identification.</li>
+                <li>Key data points: expiration dates, family status, litigation history.</li>
+            </ul>
+        </div>
+        
+        <div class="slide" id="slide10">
+            <h2>Example in Action: Auvelity <span class="emoji-icon">💊</span></h2>
+            <p>For a drug like Auvelity (with patents e.g., US 9,314,462; 9,707,191; 10,058,518; 10,105,361; 12,036,191), our system would:</p>
+            <ol style="text-align: left; max-width: 600px; margin: 0 auto; list-style-position: inside; padding-left: 20px;">
+                <li style="margin-bottom:10px;">Pull Orange Book listings (DS/DP flags, expirations).</li>
+                <li style="margin-bottom:10px;">Analyze Axsome Therapeutics' SEC filings for mentions and context (e.g., "critical for Auvelity's protection").</li>
+                <li style="margin-bottom:10px;">Fetch USPTO data (family links, first claims).</li>
+                <li style="margin-bottom:10px;">Check litigation/PTAB status.</li>
+                <li style="margin-bottom:10px;">Score each patent across all dimensions to identify which are most central to Auvelity's commercial value and IP protection.</li>
+            </ol>
+        </div>
+
+        <div class="slide" id="slide11">
+            <div class="icon">💡</div>
+            <h2>Conclusion</h2>
+            <p>This automated methodology empowers us to <span class="highlight">consistently and efficiently</span> pinpoint the patents that truly drive a drug's value.</p>
+            <p>It provides a powerful tool for informed investment decisions, robust competitive intelligence, and proactive legal and regulatory strategy.</p>
+            <h3>Thank You!</h3>
+        </div>
+
+        <div class="navigation">
+            <button id="prevButton" class="nav-button" onclick="changeSlide(-1)">Previous</button>
+            <button id="nextButton" class="nav-button" onclick="changeSlide(1)">Next</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        const prevButton = document.getElementById('prevButton');
+        const nextButton = document.getElementById('nextButton');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+            updateNavButtons();
+        }
+
+        function changeSlide(direction) {
+            currentSlide += direction;
+            if (currentSlide < 0) {
+                currentSlide = 0;
+            }
+            if (currentSlide >= totalSlides) {
+                currentSlide = totalSlides - 1;
+            }
+            showSlide(currentSlide);
+        }
+        
+        function updateNavButtons() {
+            if (currentSlide === 0) {
+                prevButton.disabled = true;
+            } else {
+                prevButton.disabled = false;
+            }
+
+            if (currentSlide === totalSlides - 1) {
+                nextButton.disabled = true;
+            } else {
+                nextButton.disabled = false;
+            }
+        }
+
+        // Initialize
+        showSlide(currentSlide);
+    </script>
+
+</body>
+</html>
