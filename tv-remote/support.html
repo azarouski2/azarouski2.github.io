@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Fix a connection, share a problem report or contact us.">
+  <title>Support · TV Remote</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Pages">
+    <a href="index.html">TV Remote</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+  <main>
+    <h1>Support</h1>
+    <p>Most connection problems have a quick fix. Find the code from the app below. If the steps do not help, <a href="#contact">contact us</a>.</p>
+
+    <h2>Before you start</h2>
+    <ul>
+      <li>TV Remote works with Android TV, Google TV, LG webOS TVs, Sony Bravia TVs, Vizio SmartCast TVs and <a href="#apple-home">TVs in Apple Home</a>. It needs an iPhone with iOS 18 or later.</li>
+      <!-- SAMSUNG: add "Samsung TVs from 2017 and later" to the list above. -->
+      <li>Turn on your TV. A TV in standby may not appear.</li>
+      <li>Connect your iPhone to the network your TV uses.</li>
+      <li>Allow Local Network access when iOS asks. The app cannot find a TV without it.</li>
+      <li>Watch the TV. It shows a code or PIN to enter in the app, or asks you to allow the app.</li>
+      <li>LG TVs and some Sony TVs do not appear in a search. Add them with Add by IP address. The network settings of the TV show its IP address.</li>
+    </ul>
+
+    <h2>Find your error code</h2>
+    <p>The app shows a short code with each problem, for example “Error C-01”. Everyone with the same problem sees the same code, so it does not identify you. The app shows these steps with each problem. Remote settings → Help has the most common ones.</p>
+
+    <h2>Finding a TV</h2>
+    <section class="card">
+      <h3>No TVs found</h3>
+      <p class="codes">Error <span id="S-01">S-01</span></p>
+      <p>Check that the TV is on and uses the same network as this iPhone. Guest networks can hide it.</p>
+      <ol>
+        <li>Turn on the TV and wait for its home screen.</li>
+        <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
+        <li>LG TVs and some Sony TVs do not appear in a search. Use Add by IP address.</li>
+        <li>If you use a VPN on this iPhone, turn it off and try again.</li>
+        <li>Restart the TV if it still does not answer.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>Local network access is off</h3>
+      <p class="codes">Error <span id="S-02">S-02</span>, <span id="P-04">P-04</span>, <span id="C-02">C-02</span></p>
+      <p>iOS does not let the app reach your TV.</p>
+      <ol>
+        <li>Open Settings and find TV Remote.</li>
+        <li>Turn on Local Network.</li>
+        <li>Return to the app. It tries again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The search stopped</h3>
+      <p class="codes">Error <span id="S-03">S-03</span></p>
+      <p>Check that Wi-Fi is on.</p>
+      <ol>
+        <li>Turn on Wi-Fi on this iPhone.</li>
+        <li>If you use a VPN on this iPhone, turn it off and try again.</li>
+        <li>Search again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>Use Find TVs for this TV</h3>
+      <p class="codes">Error <span id="S-04">S-04</span></p>
+      <p>It is an Android TV or Google TV. The app pairs it only from a search.</p>
+      <ol>
+        <li>Turn on the TV and wait for its home screen.</li>
+        <li>Go back to Devices and tap Find TVs.</li>
+        <li>Choose the TV in the list.</li>
+        <li>Restart the TV if it still does not answer.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>This TV is not supported</h3>
+      <p class="codes">Error <span id="S-05">S-05</span>, <span id="P-08">P-08</span></p>
+      <p>Its software is too old for this app.</p>
+      <ol>
+        <li>Look for a software update in the TV settings, then try again.</li>
+        <!-- SAMSUNG: <li>This app works with Samsung TVs from 2017 and later.</li> -->
+      </ol>
+    </section>
+
+    <h2>Pairing a TV</h2>
+    <section class="card">
+      <h3>The code did not match</h3>
+      <p class="codes">Error <span id="P-01">P-01</span></p>
+      <p>Try again and enter the new code from the TV.</p>
+      <ol>
+        <li>Each try shows a new code. Enter only the code that is on the TV now.</li>
+        <li>Codes use 0–9 and A–F only.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The PIN or key did not match</h3>
+      <p class="codes">Error <span id="P-07">P-07</span></p>
+      <p>Check it on the TV, then try again.</p>
+      <ol>
+        <li>Vizio: each try shows a new PIN. Enter only the PIN that is on the TV now.</li>
+        <li>Sony: in the network settings of the TV, open IP control and read the Pre-Shared Key. Capital and small letters must match.</li>
+        <li>Sony: set Authentication to Normal and Pre-Shared Key.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The TV is busy</h3>
+      <p class="codes">Error <span id="P-09">P-09</span></p>
+      <p>It may be pairing with another phone. Wait a minute, then try again.</p>
+      <ol>
+        <li>Wait until the PIN leaves the TV screen, then try again.</li>
+        <li>If the TV stays busy, restart it.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The TV declined</h3>
+      <p class="codes">Error <span id="P-02">P-02</span></p>
+      <p>Try again and accept the request on the TV.</p>
+      <ol>
+        <li>Look at the TV. If it asks to allow this iPhone, accept.</li>
+        <li>Android TV and Google TV: each try shows a new code. Enter only the code that is on the TV now.</li>
+        <!-- SAMSUNG: <li>Samsung: if the TV does not ask, open its settings, then General → External Device Manager → Device Connection Manager. Allow TV Remote in the device list.</li>
+        <li>Samsung: if TV Remote is in the list but pairing still fails, delete it there and pair again.</li> -->
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The TV did not answer, or the connection stopped</h3>
+      <p class="codes">Error <span id="P-03">P-03</span>, <span id="P-06">P-06</span></p>
+      <p>Check that the TV is on and that both devices use the same network.</p>
+      <ol>
+        <li>Turn on the TV and wait for its home screen.</li>
+        <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
+        <li>LG: if the network settings of the TV have LG Connect Apps, turn it on.</li>
+        <li>Sony: in the network settings of the TV, open IP control. Set Authentication to Normal and Pre-Shared Key.</li>
+        <!-- SAMSUNG: <li>Samsung: accept the question on the TV within 30 seconds.</li> -->
+        <li>If you use a VPN on this iPhone, turn it off and try again.</li>
+        <li>Restart the TV if it still does not answer.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The pairing was not saved</h3>
+      <p class="codes">Error <span id="P-05">P-05</span></p>
+      <p>Unlock this iPhone, then try again.</p>
+      <ol>
+        <li>Keep this iPhone unlocked while you pair.</li>
+        <li>Android TV and Google TV: each try shows a new code. Enter only the code that is on the TV now.</li>
+      </ol>
+    </section>
+
+    <h2>Connecting to a saved TV</h2>
+    <section class="card">
+      <h3>The TV did not answer, or the app can’t reach it</h3>
+      <p class="codes">Error <span id="C-01">C-01</span>, <span id="C-03">C-03</span></p>
+      <p>The TV may be off, on another network or have a new address. Its pairing stays saved.</p>
+      <ol>
+        <li>Turn on the TV and wait for its home screen.</li>
+        <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
+        <li>Search again. If the saved TV shows “On this network”, tap it.</li>
+        <li>A TV with a new name appears under Nearby. Pair it as a new TV.</li>
+        <li>LG TVs and some Sony TVs do not appear in a search. They can have a new IP address. Find it in the network settings of the TV, then use Add by IP address. The pairing stays saved.</li>
+        <li>If you use a VPN on this iPhone, turn it off and try again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>The TV no longer accepts this iPhone, or needs a new pairing</h3>
+      <p class="codes">Error <span id="C-04">C-04</span>, <span id="C-05">C-05</span></p>
+      <p>Someone may have removed this iPhone in the TV settings. A reset of the TV or a new iPhone can also cause this.</p>
+      <ol>
+        <li>Make sure that you can see the screen of this TV.</li>
+        <li>Pair again and follow the instructions on that screen.</li>
+        <li>The TV stays in your list if you cancel.</li>
+      </ol>
+    </section>
+
+    <h2 id="apple-home">TVs in Apple Home</h2>
+    <p>The app can also control a TV that you added in Apple’s Home app. On Devices, tap TVs in Apple Home. iOS then asks for access. Which keys work depends on the TV. There is no keyboard for these TVs.</p>
+    <section class="card">
+      <h3>Apple Home access is off</h3>
+      <p class="codes">Error <span id="H-01">H-01</span></p>
+      <p>iOS does not let the app use Apple Home.</p>
+      <ol>
+        <li>Open Settings and find TV Remote.</li>
+        <li>Turn on HomeKit.</li>
+        <li>Return to the app. It tries again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>No TVs in Apple Home</h3>
+      <p class="codes">Error <span id="H-02">H-02</span></p>
+      <p>Add the TV in the Home app first. Only some TVs support Apple Home.</p>
+      <ol>
+        <li>Check in the TV settings that the TV supports Apple Home.</li>
+        <li>Open the Home app, tap Add, then Add Accessory. Follow the steps for your TV.</li>
+        <li>Return to the app and search again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>Apple Home did not answer</h3>
+      <p class="codes">Error <span id="H-03">H-03</span></p>
+      <p>Open the Home app and check that it shows your home. Then try again.</p>
+      <ol>
+        <li>Open the Home app and wait until it shows your home.</li>
+        <li>In Settings, check that you are signed in to iCloud and that Home is on there.</li>
+        <li>Return to the app and try again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>Apple Home can’t reach this TV</h3>
+      <p class="codes">Error <span id="H-04">H-04</span></p>
+      <p>The TV may be off or on another network. It stays in your list.</p>
+      <ol>
+        <li>Turn on the TV and wait for its home screen.</li>
+        <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
+        <li>Open the Home app. If the TV shows “No Response” there, restart the TV.</li>
+        <li>If you use a VPN on this iPhone, turn it off and try again.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>This TV is not in Apple Home</h3>
+      <p class="codes">Error <span id="H-05">H-05</span></p>
+      <p>Someone may have removed or reset it. Add it in the Home app, then search again.</p>
+      <ol>
+        <li>Open the Home app and look for the TV.</li>
+        <li>If it is missing, add it there again.</li>
+        <li>Search again in the app and choose the TV. It appears as a new TV.</li>
+        <li>Forget the old entry: tap the pencil next to it, then Forget TV.</li>
+      </ol>
+    </section>
+
+    <h2 id="report">Share a problem report</h2>
+    <p>A report shows us what the app tried. Make it soon after the problem, because the steps disappear when the app closes.</p>
+    <ol>
+      <li>In the app, open Remote settings → Help → Problem report.</li>
+      <li>Read the report. Sharing sends exactly this text.</li>
+      <li>Tap Share report and choose your mail app.</li>
+      <li>Send it to the address below. Add the TV model if you like.</li>
+    </ol>
+    <p>The report has no TV names, pairing codes, keys, network addresses or typed text. Please do not add passwords or pairing codes to your message. The <a href="privacy.html">Privacy Policy</a> explains how we handle it.</p>
+
+    <h2>Purchases and refunds</h2>
+    <p>Apple handles payments, cancellations and refunds. The <a href="terms.html">Terms of Use</a> explain each step.</p>
+
+    <!-- CONTACT DETAILS. This is the only place with the name and the address.
+         Replace both placeholders in this section. site/check.sh fails until then. -->
+    <h2 id="contact">Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:storebestapps@gmail.com">storebestapps@gmail.com</a></p>
+      <p>TV Remote is provided by Anton Zarouski.</p>
+      <p>Please include the error code, the TV model and what you did before the problem.</p>
+    </div>
+  </main>
+  <footer>
+    <p>TV Remote is an independent app. No TV maker or platform owner makes, sponsors or endorses it.</p>
+  </footer>
+</body>
+</html>
