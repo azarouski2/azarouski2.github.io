@@ -20,37 +20,29 @@
     <h1>Privacy Policy</h1>
     <p class="muted">Effective 17 December 2026</p>
     <p>This policy covers the TV Remote app for iPhone and this website. The <a href="support.html#contact">contact section</a> names who provides the app and how to reach us.</p>
-
     <div class="card">
       <h2>In short</h2>
       <ul>
-        <!-- today-only: start. Change these lines when the block "Usage and crash data" goes live. -->
         <li>The app sends us nothing automatically.</li>
         <li>It has no account, ads, analytics or tracking.</li>
-        <!-- today-only: end -->
         <li>Your TV names and pairing keys are stored on your iPhone, not on a server of ours.</li>
         <li>We receive a problem report only if you share it with us.</li>
       </ul>
     </div>
-
     <h2>What stays on your iPhone</h2>
     <ul>
-      <li><strong>Saved TVs.</strong> The name and identifier of each paired TV, and any nickname you give it. For a TV in Apple Home, the identifier is the one that Apple Home gives it. The identifier is the name that the TV announces on your network, an identifier that the TV reports, or, for a Sony TV, its model name. For a Vizio TV, the app keeps a digest of the serial number, not the number. For a TV that you added by its IP address, the app also keeps that address.</li>
+      <li><strong>Saved TVs.</strong> The name and identifier of each paired TV, and any nickname you give it. For a TV in Apple Home, the identifier is the one that Apple Home gives it. The identifier is the name that the TV announces on your network, an identifier that the TV reports, or, for a Sony TV that reports nothing unique, a random identifier that the app makes. For a Vizio TV, the app keeps a digest of the serial number, not the number. For a Sony TV, it keeps a digest of the serial number or of another hardware identifier that the TV reports, not the number itself, and the model name. For a TV that you added by its IP address, the app also keeps that address. If you only try a TV without saving it, the app keeps its name and key in memory and forgets them when you decide against it or when the app closes.</li>
       <li><strong>Pairing keys.</strong> In the iOS Keychain: a key for this iPhone, and for each paired TV what the TV or you gave the app to open later sessions. That is a client key (LG), an access token (Vizio) or the pre-shared key that you set on the TV (Sony). For Android TV, Google TV, LG and Vizio, the app also keeps a digest of the TV’s public key, so that another device cannot pose as the TV. For Vizio, it also keeps the random identifier that names this iPhone to that TV. These items do not sync through iCloud and cannot move to another iPhone.</li>
-      <!-- SAMSUNG: add "an access token (Samsung)" to the list of keys above, and "Samsung" to the certificate sentence. -->
       <li><strong>App settings.</strong> For example, the remote color, the position of the volume buttons and whether you have seen the tour. If the app offers a purchase, it also keeps the first three dates on which you used the remote, which TVs need the purchase, and whether it has shown its offer.</li>
       <li><strong>Recent steps.</strong> Up to 30 steps, such as “Search” or “Connection”, with their result. They exist only in memory and disappear when the app closes. They hold no TV names, pairing codes, network addresses or typed text.</li>
     </ul>
     <p>Saved TVs and app settings can be part of an iPhone backup that you make with iCloud or a computer. Apple’s terms and your backup settings apply to it.</p>
-
     <h2>What goes to your TV</h2>
     <p>The app searches your local network for TVs after you ask it to. iOS asks for your permission first. If you type the IP address of a TV, the app asks the device at that address what it is. It sends no key before the device has answered as a TV. When you use the remote, the app sends button presses and any text you type for the TV directly to that TV. They do not pass through our servers.</p>
     <p><strong>Encryption.</strong> The connection to Android TV, Google TV, LG and Vizio TVs is encrypted. Sony Bravia TVs only offer an unencrypted connection. Other devices on your network could read what the app sends to a Sony TV, including the pre-shared key. Do not use a password from elsewhere as that key. When you add a TV by its IP address, the app first asks the device what it is. That question is unencrypted for Sony and encrypted for LG and Vizio. It contains no key or typed text.</p>
-    <!-- SAMSUNG: add "Samsung" to the encrypted list above. -->
-    <p><strong>TVs in Apple Home.</strong> If you choose TVs in Apple Home, iOS asks whether the app may use your home data. The app then looks for TVs in your homes. It saves the name and identifier of a TV that you choose, only on your iPhone. Apple Home delivers your button presses to that TV. The app does not use your other accessories, and it does not save the names of homes or rooms. We never receive home data, and we do not use it for ads or marketing.</p>
+    <p><strong>TVs in Apple Home.</strong> If you choose TVs in Apple Home, iOS asks whether the app may use your home data. The app then looks for TVs in your homes. It saves the name and identifier of a TV that you choose after the first connection works, only on your iPhone. Apple Home delivers your button presses to that TV. The app does not use your other accessories, and it does not save the names of homes or rooms. We never receive home data, and we do not use it for ads or marketing.</p>
     <p>A TV that you pair in the app also learns the name of the app and a key that identifies this iPhone to it. It does not get the name of your iPhone from the app. While connected, the TV can report its state, such as the volume. The app does not save this.</p>
     <p>Your TV, and the apps on it, handle what they receive under their own privacy policies.</p>
-
     <h2>What can leave your iPhone</h2>
     <h3>Problem reports</h3>
     <p>In Remote settings → Help → Problem report you can read a report of the recent steps. It contains the app version, the main iOS version, relative times, the type of TV platform and the results. It goes nowhere until you tap Share report and choose a recipient in the iOS share sheet. The service you choose then handles it.</p>
@@ -61,28 +53,8 @@
     <p>If the app offers a purchase, Apple handles it. We do not receive your card details or your Apple Account password. The app checks on your iPhone, through Apple’s system, whether you have an active purchase. Apple gives us sales reports that do not identify you.</p>
     <h3>Data from Apple</h3>
     <p>If you allow Apple to share analytics with app developers, Apple can give us crash reports and usage statistics. You control this in the iOS Settings, under Privacy &amp; Security → Analytics &amp; Improvements. <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> applies.</p>
-
-    <!-- =====================================================================
-    SWITCHED OFF: Firebase Analytics, Crashlytics and Remote Config.
-    The app contains none of them today. Publish this block only together with
-    the app version that contains the SDKs. Follow "Switch on the Firebase
-    block" in site/README.md first. Then delete this comment line and the
-    closing one, and check each sentence against the real configuration.
-
-    <h2>Usage and crash data</h2>
-    <p>The app uses Firebase, a service of Google. Google processes the data below for us.</p>
-    <ul>
-      <li><strong>Usage statistics (Google Analytics for Firebase).</strong> Only if you allow it. The app sends events such as “search finished” with a result, the app version, and device and system details. We use them to see where connections fail. They are kept for ANALYTICS_RETENTION.</li>
-      <li><strong>Crash reports (Firebase Crashlytics).</strong> Only if you allow it. A report contains the place in the code that failed, the state of the app, device and system details, and an installation identifier. Google keeps it for 90 days and then starts to remove it.</li>
-      <li><strong>App configuration (Firebase Remote Config).</strong> The app asks Google for its current settings. The request contains an installation identifier, language, country, time zone, and app and system versions. Google keeps the identifier until we ask to delete it, and then removes it within 180 days.</li>
-    </ul>
-    <p>We never add TV names, nicknames, pairing codes, network addresses or typed text to this data. We do not use it for ads or to track you across other companies’ apps and websites.</p>
-    <p>You can change your choice at any time in CONSENT_LOCATION. The remote works the same without usage statistics and crash reports. Google describes its processing in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
-    ====================================================================== -->
-
     <h2>This website</h2>
     <p>These pages set no cookies and run no scripts. GitHub Pages, a service of GitHub, delivers them. GitHub logs the IP address of each visitor and stores it for security purposes. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">data collection on GitHub Pages</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
-
     <h2>Your choices and deletion</h2>
     <ul>
       <li><strong>One TV.</strong> On Devices, tap the pencil next to the TV, then Forget TV. This removes its name, nickname, address and keys from the iPhone. The TV can still list your iPhone. You can remove it there in the TV settings.</li>
@@ -92,13 +64,10 @@
       <li><strong>Network access.</strong> Turn off Local Network for TV Remote in the iOS Settings. The app then cannot find or control a TV on your network.</li>
       <li><strong>Messages to us.</strong> Write to us to get a copy, a correction or deletion. Depending on where you live, you can have more rights and can complain to your data protection authority.</li>
     </ul>
-
     <h2>Who gets your data</h2>
     <p>We do not sell personal data. Only the services named on this page process it for us, and we require them to protect it as this policy does. We can also disclose data if the law requires it.</p>
-
     <h2>Changes</h2>
     <p>If the app starts to handle data differently, we will update this page and its date before that version is released. If a change needs your consent, the app will ask for it.</p>
-
     <h2>Contact</h2>
     <p>For a privacy question, use the address in the <a href="support.html#contact">contact section</a>.</p>
   </main>

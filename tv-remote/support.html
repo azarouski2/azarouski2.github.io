@@ -19,21 +19,17 @@
   <main>
     <h1>Support</h1>
     <p>Most connection problems have a quick fix. Find the code from the app below. If the steps do not help, <a href="#contact">contact us</a>.</p>
-
     <h2>Before you start</h2>
     <ul>
       <li>TV Remote works with Android TV, Google TV, LG webOS TVs, Sony Bravia TVs, Vizio SmartCast TVs and <a href="#apple-home">TVs in Apple Home</a>. It needs an iPhone with iOS 18 or later.</li>
-      <!-- SAMSUNG: add "Samsung TVs from 2017 and later" to the list above. -->
       <li>Turn on your TV. A TV in standby may not appear.</li>
       <li>Connect your iPhone to the network your TV uses.</li>
       <li>Allow Local Network access when iOS asks. The app cannot find a TV without it.</li>
       <li>Watch the TV. It shows a code or PIN to enter in the app, or asks you to allow the app.</li>
       <li>LG TVs and some Sony TVs do not appear in a search. Add them with Add by IP address. The network settings of the TV show its IP address.</li>
     </ul>
-
     <h2>Find your error code</h2>
     <p>The app shows a short code with each problem, for example “Error C-01”. Everyone with the same problem sees the same code, so it does not identify you. The app shows these steps with each problem. Remote settings → Help has the most common ones.</p>
-
     <h2>Finding a TV</h2>
     <section class="card">
       <h3>No TVs found</h3>
@@ -84,10 +80,8 @@
       <p>Its software is too old for this app.</p>
       <ol>
         <li>Look for a software update in the TV settings, then try again.</li>
-        <!-- SAMSUNG: <li>This app works with Samsung TVs from 2017 and later.</li> -->
       </ol>
     </section>
-
     <h2>Pairing a TV</h2>
     <section class="card">
       <h3>The code did not match</h3>
@@ -124,8 +118,6 @@
       <ol>
         <li>Look at the TV. If it asks to allow this iPhone, accept.</li>
         <li>Android TV and Google TV: each try shows a new code. Enter only the code that is on the TV now.</li>
-        <!-- SAMSUNG: <li>Samsung: if the TV does not ask, open its settings, then General → External Device Manager → Device Connection Manager. Allow TV Remote in the device list.</li>
-        <li>Samsung: if TV Remote is in the list but pairing still fails, delete it there and pair again.</li> -->
       </ol>
     </section>
     <section class="card">
@@ -137,7 +129,6 @@
         <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
         <li>LG: if the network settings of the TV have LG Connect Apps, turn it on.</li>
         <li>Sony: in the network settings of the TV, open IP control. Set Authentication to Normal and Pre-Shared Key.</li>
-        <!-- SAMSUNG: <li>Samsung: accept the question on the TV within 30 seconds.</li> -->
         <li>If you use a VPN on this iPhone, turn it off and try again.</li>
         <li>Restart the TV if it still does not answer.</li>
       </ol>
@@ -151,7 +142,6 @@
         <li>Android TV and Google TV: each try shows a new code. Enter only the code that is on the TV now.</li>
       </ol>
     </section>
-
     <h2>Connecting to a saved TV</h2>
     <section class="card">
       <h3>The TV did not answer, or the app can’t reach it</h3>
@@ -162,7 +152,8 @@
         <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
         <li>Search again. If the saved TV shows “On this network”, tap it.</li>
         <li>A TV with a new name appears under Nearby. Pair it as a new TV.</li>
-        <li>LG TVs and some Sony TVs do not appear in a search. They can have a new IP address. Find it in the network settings of the TV, then use Add by IP address. The pairing stays saved.</li>
+        <li>LG TVs do not appear in a search. They can have a new IP address. Find it in the network settings of the TV, then use Add by IP address. The pairing stays saved.</li>
+        <li>Some Sony TVs do not appear in a search either. Find the new IP address in the network settings of the TV. On Devices, tap the pencil next to the TV and enter the address. The pairing stays saved.</li>
         <li>If you use a VPN on this iPhone, turn it off and try again.</li>
       </ol>
     </section>
@@ -173,10 +164,19 @@
       <ol>
         <li>Make sure that you can see the screen of this TV.</li>
         <li>Pair again and follow the instructions on that screen.</li>
-        <li>The TV stays in your list if you cancel.</li>
+        <li>A saved TV stays in your list if you cancel.</li>
       </ol>
     </section>
-
+    <section class="card">
+      <h3>Another TV answered</h3>
+      <p class="codes">Error <span id="C-06">C-06</span></p>
+      <p>Another TV has the address of this TV now. The app sent no buttons to it. This can happen with two Sony TVs of the same model.</p>
+      <ol>
+        <li>Turn on the TV that you want to control and wait for its home screen.</li>
+        <li>Find its IP address in its network settings. If you have two TVs of the same model, compare the address on each of them.</li>
+        <li>On Devices, tap the pencil next to the TV and enter the address. The pairing stays saved.</li>
+      </ol>
+    </section>
     <h2 id="apple-home">TVs in Apple Home</h2>
     <p>The app can also control a TV that you added in Apple’s Home app. On Devices, tap TVs in Apple Home. iOS then asks for access. Which keys work depends on the TV. There is no keyboard for these TVs.</p>
     <section class="card">
@@ -212,7 +212,7 @@
     <section class="card">
       <h3>Apple Home can’t reach this TV</h3>
       <p class="codes">Error <span id="H-04">H-04</span></p>
-      <p>The TV may be off or on another network. It stays in your list.</p>
+      <p>The TV may be off or on another network. A saved TV stays in your list.</p>
       <ol>
         <li>Turn on the TV and wait for its home screen.</li>
         <li>Connect the iPhone and the TV to the same network. Avoid a guest network.</li>
@@ -231,7 +231,6 @@
         <li>Forget the old entry: tap the pencil next to it, then Forget TV.</li>
       </ol>
     </section>
-
     <h2 id="report">Share a problem report</h2>
     <p>A report shows us what the app tried. Make it soon after the problem, because the steps disappear when the app closes.</p>
     <ol>
@@ -241,12 +240,8 @@
       <li>Send it to the address below. Add the TV model if you like.</li>
     </ol>
     <p>The report has no TV names, pairing codes, keys, network addresses or typed text. Please do not add passwords or pairing codes to your message. The <a href="privacy.html">Privacy Policy</a> explains how we handle it.</p>
-
     <h2>Purchases and refunds</h2>
     <p>Apple handles payments, cancellations and refunds. The <a href="terms.html">Terms of Use</a> explain each step.</p>
-
-    <!-- CONTACT DETAILS. This is the only place with the name and the address.
-         Replace both placeholders in this section. site/check.sh fails until then. -->
     <h2 id="contact">Contact</h2>
     <div class="card">
       <p>Email: <a href="mailto:storebestapps@gmail.com">storebestapps@gmail.com</a></p>
