@@ -18,12 +18,12 @@
   </nav>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="muted">Effective 17 December 2026</p>
+    <p class="muted">Effective 18 December 2026</p>
     <p>This policy covers the TV Remote app for iPhone and this website. The <a href="support.html#contact">contact section</a> names who provides the app and how to reach us.</p>
     <div class="card">
       <h2>In short</h2>
       <ul>
-        <li>The app sends us nothing automatically.</li>
+        <li>The app asks Google for the settings of its purchase screens. It sends no usage data.</li>
         <li>It has no account, ads, analytics or tracking.</li>
         <li>Your TV names and pairing keys are stored on your iPhone, not on a server of ours.</li>
         <li>We receive a problem report only if you share it with us.</li>
@@ -33,7 +33,7 @@
     <ul>
       <li><strong>Saved TVs.</strong> The name and identifier of each paired TV, and any nickname you give it. For a TV in Apple Home, the identifier is the one that Apple Home gives it. The identifier is the name that the TV announces on your network, an identifier that the TV reports, or, for a Sony TV that reports nothing unique, a random identifier that the app makes. For a Vizio TV, the app keeps a digest of the serial number, not the number. For a Sony TV, it keeps a digest of the serial number or of another hardware identifier that the TV reports, not the number itself, and the model name. For a TV that you added by its IP address, the app also keeps that address. If you only try a TV without saving it, the app keeps its name and key in memory and forgets them when you decide against it or when the app closes.</li>
       <li><strong>Pairing keys.</strong> In the iOS Keychain: a key for this iPhone, and for each paired TV what the TV or you gave the app to open later sessions. That is a client key (LG), an access token (Vizio) or the pre-shared key that you set on the TV (Sony). For Android TV, Google TV, LG and Vizio, the app also keeps a digest of the TV’s public key, so that another device cannot pose as the TV. For Vizio, it also keeps the random identifier that names this iPhone to that TV. These items do not sync through iCloud and cannot move to another iPhone.</li>
-      <li><strong>App settings.</strong> For example, the remote color, the position of the volume buttons and whether you have seen the tour. If the app offers a purchase, it also keeps the first three dates on which you used the remote, which TVs need the purchase, and whether it has shown its offer.</li>
+      <li><strong>App settings.</strong> For example, the remote color, the position of the volume buttons and whether you have seen the tour. If the app offers a purchase, it also keeps how many buttons you pressed today, so that it can apply the free daily limit, and the last valid paywall settings that it received.</li>
       <li><strong>Recent steps.</strong> Up to 30 steps, such as “Search” or “Connection”, with their result. They exist only in memory and disappear when the app closes. They hold no TV names, pairing codes, network addresses or typed text.</li>
     </ul>
     <p>Saved TVs and app settings can be part of an iPhone backup that you make with iCloud or a computer. Apple’s terms and your backup settings apply to it.</p>
@@ -53,6 +53,8 @@
     <p>If the app offers a purchase, Apple handles it. We do not receive your card details or your Apple Account password. The app checks on your iPhone, through Apple’s system, whether you have an active purchase. Apple gives us sales reports that do not identify you.</p>
     <h3>Data from Apple</h3>
     <p>If you allow Apple to share analytics with app developers, Apple can give us crash reports and usage statistics. You control this in the iOS Settings, under Privacy &amp; Security → Analytics &amp; Improvements. <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> applies.</p>
+    <h2>App configuration</h2>
+    <p>The app uses Firebase Remote Config, a service of Google, to receive the settings of its purchase screens: which plans they show and how many free button presses a day the app allows. Google processes this data for us. The request contains an installation identifier that Firebase makes, your language, country and time zone, and the app and system versions. It contains no TV names, nicknames, pairing codes, network addresses, typed text or button presses. Google keeps the identifier until we ask to delete it, and then removes it within 180 days. We do not use this data for ads or to track you across other companies’ apps and websites. Google describes its processing in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
     <h2>This website</h2>
     <p>These pages set no cookies and run no scripts. GitHub Pages, a service of GitHub, delivers them. GitHub logs the IP address of each visitor and stores it for security purposes. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">data collection on GitHub Pages</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
     <h2>Your choices and deletion</h2>
