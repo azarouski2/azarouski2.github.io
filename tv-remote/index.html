@@ -5,20 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="TV Remote is an iPhone remote for TVs on your local network.">
-  <title>TV Remote</title>
+  <meta name="description" content="Lost your Sony Google TV remote? Pair your iPhone over Wi-Fi with the code on the TV. See what worked on a Sony XR-65X90J and when you need a physical button.">
+  <title>Lost your Sony Google TV remote? Pair an iPhone with One Hand TV</title>
+  <link rel="canonical" href="https://azarouski2.github.io/tv-remote/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <nav aria-label="Pages">
-    <a href="index.html" aria-current="page">TV Remote</a>
+    <a href="index.html" aria-current="page">One Hand TV</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
   </nav>
-  <main>
-    <h1>TV Remote</h1>
-    <p>An iPhone app that controls your TV over your local network. It works with Android TV, Google TV, LG webOS TVs, Sony Bravia TVs, Vizio SmartCast TVs and TVs in Apple Home.</p>
+  <main itemscope itemtype="https://schema.org/MobileApplication">
+    <link itemprop="url" href="https://azarouski2.github.io/tv-remote/">
+    <h1><span itemprop="name">TV Remote Control: One Hand</span></h1>
+    <p>On your iPhone, the app appears as <span itemprop="alternateName">One Hand TV</span>.</p>
+    <p itemprop="description">Use your iPhone as a TV remote with a large OK button, arrow keys and volume controls. Available buttons depend on your TV.</p>
+    <p>Requires <span itemprop="operatingSystem">iOS 18 or later</span> and access to your TV’s home network.</p>
+    <section class="card" id="lost-remote">
+      <h2>I lost my Sony Google TV remote. Can I use my iPhone?</h2>
+      <p>Yes, if your TV is on, already connected to your network and shows a pairing code. You can enter the code on your iPhone without touching the old remote.</p>
+      <p>If the TV is off, try its physical power button. If it needs Wi-Fi setup or asks you to select Allow on the TV, you may need its built-in controls or another remote.</p>
+      <p>In One Hand TV, tap Find TVs and choose your Sony. Once paired, use the large OK button with one thumb or open Keyboard to type into a supported search field.</p>
+      <a href="#pair">Pair my TV</a> · <a href="#sony-test">See the Sony test</a> · <a href="#premium">What’s free?</a> · <a href="#limits">Limits</a>
+    </section>
+    <h2 id="pair">How do I pair an iPhone with Google TV or Android TV?</h2>
+    <ol>
+      <li>Connect your iPhone to the same home network as your TV. Avoid guest Wi-Fi.</li>
+      <li>In One Hand TV, open <strong>Devices</strong> and tap <strong>Find TVs</strong>. Allow Local Network access if prompted.</li>
+      <li>Select your TV and enter the code shown on its screen. Try an arrow key and watch the selection move on the TV. Press OK to open it.</li>
+    </ol>
+    <p>For Sony TVs running Google TV, use Find TVs even if you know the IP address. Add by IP address can pair some other Sony BRAVIA models using a pre-shared key.</p>
+    <p><a href="support.html#S-01">TV missing from the list?</a> · <a href="support.html#S-02">Local Network disabled?</a> · <a href="support.html#P-01">Code rejected?</a></p>
+    <section class="card" id="sony-test">
+      <h2>What worked on the Sony XR-65X90J?</h2>
+      <p>On <time datetime="2026-12-17">December 17, 2026</time>, we paired an iPhone 15 Pro running iOS 26.5.2 with this Sony Google TV using a development build of One Hand TV.</p>
+      <ul>
+        <li>Arrows, OK, Back, Home, volume and mute worked.</li>
+        <li>The phone reconnected without a new code after we reopened the app. It also reconnected after a minute with the phone locked.</li>
+        <li>We did not test waking the TV from standby.</li>
+      </ul>
+      <p>These results cover one model. <a href="#sony-keyboard">Text input varied by app</a>.</p>
+    </section>
+    <h2 id="compatibility">Which TVs can I control?</h2>
+    <p>Check the operating system as well as the brand. Sony sells TVs with Google TV and older BRAVIA models with their own system. The app connects to each in a different way. The TV’s settings menu shows which system it runs.</p>
+    <h3 id="tested-real-tv">Tested on a real TV</h3>
+    <ul>
+      <li><strong>Sony XR-65X90J with Google TV</strong> — use Find TVs. See <a href="#sony-test">the Sony test</a>.</li>
+    </ul>
+    <h3 id="tested-simulated">Tested with simulated TVs only</h3>
+    <p>We have not tried these routes on a real TV yet.</p>
+    <ul>
+      <li><strong>Other Google TV and Android TV models</strong> — use Find TVs. They use the same connection as the Sony test.</li>
+      <li><strong>LG webOS</strong> — use Add by IP address. The TV asks you to allow the iPhone.</li>
+      <li><strong>Sony BRAVIA models without Google TV</strong> — use Add by IP address and the Pre-Shared Key from the TV’s IP control settings.</li>
+      <li><strong>Vizio SmartCast</strong> — try Find TVs or Add by IP address. The TV shows a PIN. On supported sets, tap Inputs to switch HDMI ports. The keyboard is unavailable.</li>
+      <li><strong>LG NetCast 3.0/4.0 and older Panasonic VIERA</strong> — try Add by IP address on your home Wi-Fi. NetCast needs a device UUID and a pairing key. VIERA models that require a PIN are unsupported.</li>
+      <li><strong>TVs already in <a href="support.html#apple-home">Apple Home</a></strong> — available controls depend on what the TV shares. This can include compatible Roku TVs.</li>
+    </ul>
+    <p>One Hand TV does not directly control Apple TV boxes, Roku players or Fire TV sticks. See <a href="support.html#fire-tv">Fire TV setup via a compatible TV</a>.</p>
+    <h2 id="limits">What can’t One Hand TV do?</h2>
+    <ul>
+      <li>It cannot join a TV to Wi-Fi. A TV that is offline or on another network needs its own buttons or another remote first.</li>
+      <li>We have not tested turning a TV on from standby. If the app cannot find the TV, press the TV’s power button.</li>
+      <li>It has no voice search.</li>
+      <li>The keyboard is unavailable for Vizio, LG NetCast, Panasonic VIERA and TVs in Apple Home. It may be unavailable on Sony BRAVIA models without Google TV.</li>
+      <li>Some apps on the TV accept only some characters. See <a href="#sony-keyboard">the keyboard test</a>.</li>
+      <li>Hisense VIDAA TVs are not supported.</li>
+    </ul>
+    <h2 id="sony-keyboard">Can I type on a Sony Google TV with my iPhone?</h2>
+    <p>Yes, in supported text fields. Open search on the TV first. When the on-screen keyboard appears, tap Keyboard in One Hand TV, type on your iPhone and tap Send.</p>
+    <p>On December 18, 2026, we sent “Ёлка” from an iPhone to Google Play search on a Sony XR-65X90J. The TV displayed the word with its capital letter. On that same TV, YouTube search accepted only lowercase Latin letters in our test. Try the search field you use most before choosing Premium.</p>
+    <h2 id="premium">What does Premium add?</h2>
+    <p>You can try the arrow keys and OK for free. When a daily button limit applies, Premium removes it. Premium also includes the touchpad. Check the offer in the app for current prices and trial terms.</p>
+    <h2>Help and policies</h2>
     <ul>
       <li><a href="support.html">Support</a>: fix a connection or contact us.</li>
       <li><a href="privacy.html">Privacy</a>: what stays on your iPhone and what leaves it.</li>
@@ -26,7 +87,7 @@
     </ul>
   </main>
   <footer>
-    <p>TV Remote is an independent app. No TV maker or platform owner makes, sponsors or endorses it.</p>
+    <p>One Hand TV is an independent app. No TV maker or platform owner makes, sponsors or endorses it.</p>
   </footer>
 </body>
 </html>

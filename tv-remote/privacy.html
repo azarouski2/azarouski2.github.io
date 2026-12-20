@@ -5,26 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="What TV Remote keeps on your iPhone and what leaves it.">
-  <title>Privacy Policy · TV Remote</title>
+  <meta name="description" content="What One Hand TV keeps on your iPhone and what leaves it.">
+  <title>Privacy Policy · One Hand TV</title>
+  <link rel="canonical" href="https://azarouski2.github.io/tv-remote/privacy.html">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <nav aria-label="Pages">
-    <a href="index.html">TV Remote</a>
+    <a href="index.html">One Hand TV</a>
     <a href="support.html">Support</a>
     <a href="privacy.html" aria-current="page">Privacy</a>
     <a href="terms.html">Terms</a>
   </nav>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="muted">Effective 18 December 2026</p>
-    <p>This policy covers the TV Remote app for iPhone and this website. The <a href="support.html#contact">contact section</a> names who provides the app and how to reach us.</p>
+    <p class="muted">Effective 20 December 2026</p>
+    <p>This policy covers TV Remote Control: One Hand (shown as One Hand TV on iPhone) and this website. The <a href="support.html#contact">contact section</a> names who provides the app and how to reach us.</p>
     <div class="card">
       <h2>In short</h2>
       <ul>
-        <li>The app asks Google for the settings of its purchase screens. It sends no usage data.</li>
-        <li>It has no account, ads, analytics or tracking.</li>
+        <li>Usage statistics and crash reports are optional and off by default.</li>
+        <li>No account is required. We do not show ads.</li>
+        <li>Ad measurement with Meta, TikTok and Apple Ads is off. It requires your iOS tracking permission.</li>
         <li>Your TV names and pairing keys are stored on your iPhone, not on a server of ours.</li>
         <li>We receive a problem report only if you share it with us.</li>
       </ul>
@@ -33,6 +35,7 @@
     <ul>
       <li><strong>Saved TVs.</strong> The name and identifier of each paired TV, and any nickname you give it. For a TV in Apple Home, the identifier is the one that Apple Home gives it. The identifier is the name that the TV announces on your network, an identifier that the TV reports, or, for a Sony TV that reports nothing unique, a random identifier that the app makes. For a Vizio TV, the app keeps a digest of the serial number, not the number. For a Sony TV, it keeps a digest of the serial number or of another hardware identifier that the TV reports, not the number itself, and the model name. For a TV that you added by its IP address, the app also keeps that address. If you only try a TV without saving it, the app keeps its name and key in memory and forgets them when you decide against it or when the app closes.</li>
       <li><strong>Pairing keys.</strong> In the iOS Keychain: a key for this iPhone, and for each paired TV what the TV or you gave the app to open later sessions. That is a client key (LG), an access token (Vizio) or the pre-shared key that you set on the TV (Sony). For Android TV, Google TV, LG and Vizio, the app also keeps a digest of the TV’s public key, so that another device cannot pose as the TV. For Vizio, it also keeps the random identifier that names this iPhone to that TV. These items do not sync through iCloud and cannot move to another iPhone.</li>
+      <li><strong>Apps seen on a TV.</strong> An Android TV or Google TV tells the app which app is open on it. If that app is one of the well-known apps in the Apps list, such as Netflix or YouTube, the app keeps its name for that TV, so that the list shows it first. The name of any other app is not kept. Forgetting the TV removes this list.</li>
       <li><strong>App settings.</strong> For example, the remote color, the position of the volume buttons and whether you have seen the tour. If the app offers a purchase, it also keeps how many buttons you pressed today, so that it can apply the free daily limit, and the last valid paywall settings that it received.</li>
       <li><strong>Recent steps.</strong> Up to 30 steps, such as “Search” or “Connection”, with their result. They exist only in memory and disappear when the app closes. They hold no TV names, pairing codes, network addresses or typed text.</li>
     </ul>
@@ -40,12 +43,12 @@
     <h2>What goes to your TV</h2>
     <p>The app searches your local network for TVs after you ask it to. iOS asks for your permission first. If you type the IP address of a TV, the app asks the device at that address what it is. It sends no key before the device has answered as a TV. When you use the remote, the app sends button presses and any text you type for the TV directly to that TV. They do not pass through our servers.</p>
     <p><strong>Encryption.</strong> The connection to Android TV, Google TV, LG and Vizio TVs is encrypted. Sony Bravia TVs only offer an unencrypted connection. Other devices on your network could read what the app sends to a Sony TV, including the pre-shared key. Do not use a password from elsewhere as that key. When you add a TV by its IP address, the app first asks the device what it is. That question is unencrypted for Sony and encrypted for LG and Vizio. It contains no key or typed text.</p>
-    <p><strong>TVs in Apple Home.</strong> If you choose TVs in Apple Home, iOS asks whether the app may use your home data. The app then looks for TVs in your homes. It saves the name and identifier of a TV that you choose after the first connection works, only on your iPhone. Apple Home delivers your button presses to that TV. The app does not use your other accessories, and it does not save the names of homes or rooms. We never receive home data, and we do not use it for ads or marketing.</p>
+    <p><strong>TVs in Apple Home.</strong> If you choose TVs in Apple Home or Search Apple Home in Fire TV setup, iOS asks whether the app may use your home data. The app then looks for TVs in your homes. It saves the name and identifier of a TV that you choose after the first connection works, only on your iPhone. Apple Home delivers your button presses to that TV. The app does not use your other accessories, and it does not save the names of homes or rooms. We never receive home data, and we do not use it for ads or marketing.</p>
     <p>A TV that you pair in the app also learns the name of the app and a key that identifies this iPhone to it. It does not get the name of your iPhone from the app. While connected, the TV can report its state, such as the volume. The app does not save this.</p>
     <p>Your TV, and the apps on it, handle what they receive under their own privacy policies.</p>
     <h2>What can leave your iPhone</h2>
     <h3>Problem reports</h3>
-    <p>In Remote settings → Help → Problem report you can read a report of the recent steps. It contains the app version, the main iOS version, relative times, the type of TV platform and the results. It goes nowhere until you tap Share report and choose a recipient in the iOS share sheet. The service you choose then handles it.</p>
+    <p>In Remote settings → Help → Problem report you can read a report of the recent steps. It contains the app version, the main iOS version, relative times, the type of TV platform and the results. You can read the report, then use Email support or Share report. Email support opens your email app with the report and our address filled in. You decide whether to send it. The service you choose then handles it.</p>
     <h3>Messages to us</h3>
     <p>If you write to us, we receive your address, your message and anything you attach. We use them only to answer you and to fix the problem. We keep them for 12 months after our last reply, then delete them. You can ask us to delete them sooner.</p>
     <p>Our email provider processes these messages for us and must protect them.</p>
@@ -53,17 +56,30 @@
     <p>If the app offers a purchase, Apple handles it. We do not receive your card details or your Apple Account password. The app checks on your iPhone, through Apple’s system, whether you have an active purchase. Apple gives us sales reports that do not identify you.</p>
     <h3>Data from Apple</h3>
     <p>If you allow Apple to share analytics with app developers, Apple can give us crash reports and usage statistics. You control this in the iOS Settings, under Privacy &amp; Security → Analytics &amp; Improvements. <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> applies.</p>
+    <h2>Usage and crash data</h2>
+    <p>The app uses Firebase, a service of Google. Google processes the data below for us.</p>
+    <ul>
+      <li><strong>Usage statistics (Google Analytics for Firebase).</strong> Only if you allow it. The app sends events such as “search finished” with a result, the app version, and device and system details. We use them to see where connections fail. Events can include an app instance identifier, approximate region, tour progress, paywall views, trial starts and purchase details such as product and price. We can also receive screen durations, plan selections, settings changes, error categories, report actions and totals by remote button or swipe direction. We do not collect typed text, TV names, report contents or a stream of individual key presses in Analytics. Advertising identifiers are disabled.</li>
+      <li><strong>Crash reports (Firebase Crashlytics).</strong> Only if you allow it. Reports can be held locally before upload on a subsequent launch. A report contains the place in the code that failed, the state of the app, device and system details, and an installation identifier. Google keeps it for 90 days and then starts to remove it.</li>
+    </ul>
+    <p>We never add TV names, nicknames, pairing codes, network addresses or typed text to this data. We do not use it for ads or to track you across other companies’ apps and websites.</p>
+    <p>You can change your choice at any time in Settings under Share app usage and Share crash reports. The remote works the same without usage statistics and crash reports. Google describes its processing in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+    <h2>Ad measurement (Meta and TikTok)</h2>
+    <p>The app contains the Meta (Facebook) and TikTok software kits that measure which ads led people to the app. They are off. When a campaign is active, we may ask once after you use the remote and return to Devices. Choosing Allow in the iOS tracking prompt opts you in. You can also enable ad measurement from Settings, subject to the same iOS permission. The remote works either way.</p>
+    <p>If you allow it, the app can send the enabled ad network these events: tour steps, purchase screen shown or closed, trial started, purchase and restore. An event carries a short code for the step or screen, the product, and for a purchase its price and currency. Meta and TikTok also receive device and app details and your IP address with each event, and can link them to other data they hold about you. That is tracking under Apple’s rules. Firebase Analytics and the Meta integration keep advertising identifier collection disabled. When you allow tracking, the TikTok SDK can send the advertising and vendor identifiers.</p>
+    <p>When Apple Ads measurement is enabled and you allow both app usage and ad measurement with iOS tracking permission, we can send an attribution token to Apple to check whether an ad led to your install. Firebase receives the result and, when available, the campaign, ad group and ad identifiers. We do not save the token.</p>
+    <p>We never send TV names, nicknames, pairing codes, TV network addresses, button presses or typed text to the ad networks. To stop new events, turn off ad measurement in the app or turn off tracking for One Hand TV in the iOS Settings under Privacy &amp; Security → Tracking. Meta describes its processing in the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>, TikTok in the <a href="https://ads.tiktok.com/i18n/official/policy/privacy?lang=en">TikTok for Business Privacy Policy</a>.</p>
     <h2>App configuration</h2>
-    <p>The app uses Firebase Remote Config, a service of Google, to receive the settings of its purchase screens: which plans they show and how many free button presses a day the app allows. Google processes this data for us. The request contains an installation identifier that Firebase makes, your language, country and time zone, and the app and system versions. It contains no TV names, nicknames, pairing codes, network addresses, typed text or button presses. Google keeps the identifier until we ask to delete it, and then removes it within 180 days. We do not use this data for ads or to track you across other companies’ apps and websites. Google describes its processing in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+    <p>The app uses Firebase Remote Config, a service of Google, to receive the settings for its welcome tour and purchase screens, including the order of the tour pages, the plans on offer and the daily number of free button presses. The same service can turn ad measurement options on or off. It cannot grant tracking permission. Google processes this data for us. The request contains an installation identifier that Firebase makes, your language, country and time zone, and the app and system versions. It contains no TV names, nicknames, pairing codes, network addresses, typed text or button presses. Google keeps the identifier until we ask to delete it, and then removes it within 180 days. We do not use this data for ads or to track you across other companies’ apps and websites. Google describes its processing in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
     <h2>This website</h2>
     <p>These pages set no cookies and run no scripts. GitHub Pages, a service of GitHub, delivers them. GitHub logs the IP address of each visitor and stores it for security purposes. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">data collection on GitHub Pages</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
     <h2>Your choices and deletion</h2>
     <ul>
-      <li><strong>One TV.</strong> On Devices, tap the pencil next to the TV, then Forget TV. This removes its name, nickname, address and keys from the iPhone. The TV can still list your iPhone. You can remove it there in the TV settings.</li>
+      <li><strong>One TV.</strong> On Devices, tap the pencil next to the TV, then Forget TV. This removes its name, nickname, address, keys and the apps seen on it from the iPhone. The TV can still list your iPhone. You can remove it there in the TV settings.</li>
       <li><strong>Recent steps.</strong> Tap Clear history in the problem report, or close the app.</li>
       <li><strong>The whole app.</strong> Deleting it removes your saved TVs and settings. iOS can keep the pairing keys in its Keychain after that. To remove the key of a TV, forget the TV before you delete the app. The iPhone’s own key can remain. It holds no name or other detail about you.</li>
-      <li><strong>Apple Home access.</strong> Turn off HomeKit for TV Remote in the iOS Settings. The app then cannot use TVs in Apple Home.</li>
-      <li><strong>Network access.</strong> Turn off Local Network for TV Remote in the iOS Settings. The app then cannot find or control a TV on your network.</li>
+      <li><strong>Apple Home access.</strong> Turn off HomeKit for One Hand TV in the iOS Settings. The app then cannot use TVs in Apple Home.</li>
+      <li><strong>Network access.</strong> Turn off Local Network for One Hand TV in the iOS Settings. The app then cannot find or control a TV on your network.</li>
       <li><strong>Messages to us.</strong> Write to us to get a copy, a correction or deletion. Depending on where you live, you can have more rights and can complain to your data protection authority.</li>
     </ul>
     <h2>Who gets your data</h2>
@@ -74,7 +90,7 @@
     <p>For a privacy question, use the address in the <a href="support.html#contact">contact section</a>.</p>
   </main>
   <footer>
-    <p>TV Remote is an independent app. No TV maker or platform owner makes, sponsors or endorses it.</p>
+    <p>One Hand TV is an independent app. No TV maker or platform owner makes, sponsors or endorses it.</p>
   </footer>
 </body>
 </html>
