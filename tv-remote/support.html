@@ -27,8 +27,10 @@
       <li>Check <a href="index.html#compatibility">TV compatibility and test coverage</a> or see <a href="#apple-home">TVs in Apple Home</a>. It needs an iPhone with iOS 18 or later.</li>
       <li>Turn on your TV. A TV in standby may not appear.</li>
       <li>Connect your iPhone to the network your TV uses.</li>
+      <li>For a Wanbo projector with EShare, open EShare on the projector. Look for its EShare name in Find TVs. If the name is missing, use Add by IP address. Select a search field first to type lowercase English letters, digits and spaces. Use a trusted network because EShare commands are unencrypted.</li>
       <li>Allow Local Network access when iOS asks. The app cannot find a TV without it.</li>
       <li>Watch the TV. It shows a code or PIN to enter in the app, or asks you to allow the app.</li>
+      <li>If your Sony TV answers as Android TV but cannot pair, enable IP control on the TV. Enter its address under Add by IP address and choose Try Sony Bravia IP control. Choose a PIN or the key you set on the TV.</li>
       <li>LG TVs and some Sony TVs do not appear in a search. Add them with Add by IP address. The network settings of the TV show its IP address.</li>
     </ul>
     <h2>Find your error code</h2>
@@ -117,6 +119,16 @@
       </ol>
     </section>
     <section class="card">
+      <h3>The TV did not show a PIN</h3>
+      <p class="codes">Error <span id="P-10">P-10</span></p>
+      <p>This TV may allow only a Pre-Shared Key. Try again and choose it.</p>
+      <ol>
+        <li>On the TV, open the network settings, then IP control.</li>
+        <li>If Authentication offers Normal, choose it and try the PIN again.</li>
+        <li>Otherwise set a Pre-Shared Key there. Try again and choose Pre-Shared Key.</li>
+      </ol>
+    </section>
+    <section class="card">
       <h3>The TV declined</h3>
       <p class="codes">Error <span id="P-02">P-02</span></p>
       <p>Try again and accept the request on the TV.</p>
@@ -188,8 +200,18 @@
       </ol>
     </section>
     <h2 id="fire-tv">Can I control Fire TV?</h2>
-    <p>On Devices, open Set up Fire TV. For a compatible Fire TV television, first add it in Apple’s Home app, then tap Search Apple Home. Check the Apple Home results below.</p>
+    <p>On Devices, open Set up Fire TV or Roku. For a compatible Fire TV television, first add it in Apple’s Home app, then tap Search Apple Home. Check the Apple Home results below.</p>
     <p>For a Fire TV Stick, connect to the television it plugs into. Enable HDMI-CEC on both devices and select the Stick’s HDMI port. Try the arrows and OK. Some TVs cannot forward those keys. One Hand TV cannot pair directly with a Stick.</p>
+    <h2 id="roku">Can I control Roku?</h2>
+    <p>On compatible models, go to Settings → Apple AirPlay and HomeKit on the Roku. Add it with the Home app on your iPhone. On Devices, open Set up Fire TV or Roku, choose Roku and tap Search Apple Home. A player may offer fewer buttons than a Roku TV. You can try the TV’s HDMI input with HDMI-CEC enabled on both devices.</p>
+    <h2 id="hisense">Which connection should I use for Hisense?</h2>
+    <p>For Google TV or Android TV, tap Find TVs. For Roku TV, use the Roku steps above. On VIDAA, look for Apple Home or HomeKit in the TV settings. If available, scan the setup code with the Home app and search Apple Home in One Hand TV. For other VIDAA models, try the manufacturer’s app.</p>
+    <h2 id="launch-only">Open an app by IP address</h2>
+    <p>On your home Wi-Fi, open Devices and expand Set up Fire TV or Roku or the Samsung and Hisense help. Tap Open an app by IP address. Enter the address of the TV or player from its network settings. Select an app only after checking the device name. Opening it can interrupt playback.</p>
+    <p>We check for YouTube and Netflix. The device must support the discovery and launch requests. It may show neither app, even if both are installed. This feature cannot move the selection, change the volume or type text. A sent request does not confirm that the app appeared on the TV.</p>
+    <p>DIAL protocol specification, version 2.2.1. Copyright © 2021 Netflix, Inc. All rights reserved.</p>
+    <h2 id="volume-tv">Can I control the volume on a separate TV?</h2>
+    <p>Save both devices. In the player’s remote settings, open Volume and mute, choose the TV and test a single volume step. Confirm only if the intended TV changed volume. Select This device to remove the link. This requires a working remote for the player.</p>
     <h2 id="apple-home">TVs in Apple Home</h2>
     <p>The app can also control a TV that you added in Apple’s Home app. On Devices, tap TVs in Apple Home. iOS then asks for access. Which keys work depends on the TV. There is no keyboard for these TVs.</p>
     <section class="card">
