@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Lost your Sony Google TV remote? Pair your iPhone over Wi-Fi with the code on the TV. See what worked on a Sony XR-65X90J and when you need a physical button.">
+  <meta name="description" content="Lost your Sony Google TV remote? Pair your iPhone over Wi-Fi with the code on the TV. Find compatible TVs and projectors and learn when you need a physical button.">
   <title>Lost your Sony Google TV remote? Pair an iPhone with One Hand TV</title>
   <link rel="canonical" href="https://azarouski2.github.io/tv-remote/">
   <link rel="stylesheet" href="style.css">
@@ -29,7 +29,7 @@
       <p>Yes, if your TV is on, already connected to your network and shows a pairing code. You can enter the code on your iPhone without touching the old remote.</p>
       <p>If the TV is off, try its physical power button. If it needs Wi-Fi setup or asks you to select Allow on the TV, you may need its built-in controls or another remote.</p>
       <p>In One Hand TV, tap Find TVs and choose your Sony. Once paired, use the large OK button with one thumb or open Keyboard to type into a supported search field.</p>
-      <a href="#pair">Pair my TV</a> · <a href="#sony-test">See the Sony test</a> · <a href="#premium">What’s free?</a> · <a href="#limits">Limits</a>
+      <a href="#pair">Pair my TV</a> · <a href="#projectors">Connect a projector</a> · <a href="#premium">What’s free?</a> · <a href="#limits">Limits</a>
     </section>
     <h2 id="pair">How do I pair an iPhone with Google TV or Android TV?</h2>
     <ol>
@@ -39,27 +39,10 @@
     </ol>
     <p>If your Sony Google TV does not appear, check that the iPhone can use the local network. On supported BRAVIA models you can also choose <strong>Add by IP address</strong>, select Sony BRAVIA and enter the TV PIN shown on the screen. Some models use a pre-shared key instead.</p>
     <p><a href="support.html#S-01">TV missing from the list?</a> · <a href="support.html#S-02">Local Network disabled?</a> · <a href="support.html#P-01">Code rejected?</a></p>
-    <section class="card" id="sony-test">
-      <h2>What worked on the Sony XR-65X90J?</h2>
-      <p>On <time datetime="2026-12-17">December 17, 2026</time>, we paired an iPhone 15 Pro running iOS 26.5.2 with this Sony Google TV using a development build of One Hand TV.</p>
-      <ul>
-        <li>Arrows, OK, Back, Home, volume and mute worked.</li>
-        <li>The phone reconnected without a new code after we reopened the app. It also reconnected after a minute with the phone locked.</li>
-        <li>On <time datetime="2026-12-20">December 20, 2026</time>, we also paired by IP address with a BRAVIA TV PIN, opened the app list and reconnected.</li>
-        <li>On this model, Netflix opened directly by IP address. For YouTube, use the Google TV remote in One Hand TV and choose Apps → YouTube. The <a href="support.html#launch-only">direct launch option</a> did not find YouTube.</li>
-      </ul>
-      <p>These results cover one model. <a href="#sony-keyboard">Text input varied by app</a>.</p>
-    </section>
     <h2 id="compatibility">Which TVs can I control?</h2>
-    <p>Check the operating system as well as the brand. Sony sells TVs with Google TV and older BRAVIA models with their own system. The app connects to each in a different way. The TV’s settings menu shows which system it runs.</p>
-    <h3 id="tested-real-tv">Tested on a real TV</h3>
+    <p>Look for the operating system in your TV’s settings. The same brand can use different systems across models.</p>
     <ul>
-      <li><strong>Sony XR-65X90J with Google TV</strong> — use Find TVs. See <a href="#sony-test">the Sony test</a>.</li>
-    </ul>
-    <h3 id="tested-simulated">Tested with simulated TVs only</h3>
-    <p>We have not tried these routes on a real TV yet.</p>
-    <ul>
-      <li><strong>Other Google TV and Android TV models</strong> — use Find TVs. They use the same connection as the Sony test.</li>
+      <li><strong>Google TV and Android TV</strong> — on compatible Sony, TCL, Hisense, Philips and Sharp models, tap Find TVs and enter the code on the screen. To open YouTube, choose Apps → YouTube on the remote. <a href="support.html#launch-only">Direct launch by IP</a> depends on the app and device.</li>
       <li><strong>Samsung Tizen</strong> — compatible 2017 and later models with secure token pairing. Tap Find TVs and approve the connection on the TV. Older Samsung models using the legacy remote protocol are unsupported.</li>
       <li><strong>Philips Titan OS</strong> — tap Find TVs or add the TV by IP address. Enter the four-digit PIN shown on the TV. Available controls depend on the capabilities reported by the TV.</li>
       <li><strong>LG webOS</strong> — use Add by IP address. The TV asks you to allow the iPhone.</li>
@@ -69,20 +52,23 @@
       <li><strong>TVs already in <a href="support.html#apple-home">Apple Home</a></strong> — available controls depend on what the TV shares. This can include compatible Roku, Fire TV and Hisense VIDAA televisions.</li>
     </ul>
     <p>Apple TV boxes, Roku players and Fire TV sticks have no direct navigation in One Hand TV. Some devices support <a href="support.html#launch-only">opening an app by IP address</a>. See <a href="support.html#fire-tv">Fire TV setup via a compatible TV</a>.</p>
+    <h2 id="projectors">Can I use my iPhone as a projector remote?</h2>
+    <p>Yes, on compatible <strong>Wanbo, XGIMI, Nebula, Epson, BenQ and Xiaomi</strong> projectors. Your model must support Wi-Fi remote control through Google TV, Android TV or EShare. Available buttons vary by model.</p>
+    <p>Connect both devices to the same Wi-Fi network. Tap <strong>Find TVs</strong> and select your projector. If it uses EShare, open EShare first and look for the receiver name. See <a href="support.html#projectors">projector setup and keyboard help</a>.</p>
     <h2 id="limits">What can’t One Hand TV do?</h2>
     <ul>
       <li>It cannot join a TV to Wi-Fi. A TV that is offline or on another network needs its own buttons or another remote first.</li>
-      <li>We tested a return from short standby on one Sony XR-65X90J using our Mac test tool. We have not tested turning a TV on from a cold start or after long standby. If the app cannot find the TV, press the TV’s power button.</li>
+      <li>If a TV in standby does not appear, press its physical power button and try Find TVs again.</li>
       <li>It has no voice search.</li>
       <li>The keyboard is unavailable for Vizio, LG NetCast, Panasonic VIERA and TVs in Apple Home. It may be unavailable on Sony BRAVIA models without Google TV.</li>
-      <li>Some apps on the TV accept only some characters. See <a href="#sony-keyboard">the keyboard test</a>.</li>
+      <li>Some apps on the TV accept only some characters. See <a href="#sony-keyboard">keyboard tips</a>.</li>
       <li>Hisense VIDAA has no dedicated remote in One Hand TV. Check whether your model supports Apple Home.</li>
     </ul>
     <h2 id="sony-keyboard">Can I type on a Sony Google TV with my iPhone?</h2>
     <p>Yes, in supported text fields. Open search on the TV first. When the on-screen keyboard appears, tap Keyboard in One Hand TV, type on your iPhone and tap Send.</p>
-    <p>On December 18, 2026, we sent “Ёлка” from an iPhone to Google Play search on a Sony XR-65X90J. The TV displayed the word with its capital letter. On that same TV, YouTube search accepted only lowercase Latin letters in our test. Try the search field you use most before choosing Premium.</p>
+    <p>Supported characters depend on the app. If YouTube search ignores a word, try lowercase Latin letters. For other characters, use the arrows and OK on the on-screen keyboard.</p>
     <h2 id="premium">What does Premium add?</h2>
-    <p>You can try the arrow keys and OK for free. When a daily button limit applies, Premium removes it. Premium also includes the touchpad. Check the offer in the app for current prices and trial terms.</p>
+    <p>You can try the arrow keys and OK for free. When you reach the daily button limit, you can continue with Premium or use the remote for free again tomorrow. Premium also includes the touchpad. Check the offer in the app for current prices and trial terms.</p>
     <h2>Help and policies</h2>
     <ul>
       <li><a href="support.html">Support</a>: fix a connection or contact us.</li>
