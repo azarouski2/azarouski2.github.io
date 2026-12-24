@@ -26,7 +26,7 @@
       <ul>
         <li>Your photos, notes, room names, device names and remembered places stay on your iPhone.</li>
         <li>The app sends usage data and crash reports to Google Firebase. Both are on at first. You can turn each one off in Settings, under Privacy.</li>
-        <li>No account, and no ads in the app. If we advertise the app, it can measure which ads work, but only after you say yes twice: in Settings and in the question of iOS.</li>
+        <li>No account, and no ads in the app. If we advertise the app, it can measure which ads work, but only after you say yes to the question of iOS about tracking. You can turn it off or on later in Settings.</li>
       </ul>
     </div>
 
@@ -50,7 +50,7 @@
       <li><strong>Camera.</strong> For the lens search and the night-vision check. Your iPhone analyzes the picture itself. A picture is stored when you choose to keep it in the lens search, press the round button in the night-vision check, or turn on Auto there. Auto is off at first. The app does not use the microphone.</li>
       <li><strong>Location.</strong> The app asks only when you remember a Bluetooth device, which needs Premium. It uses your location only while the Bluetooth list or a Bluetooth device is open.</li>
       <li><strong>Motion.</strong> If iOS asks, this is for the magnet check. Readings are used at once and not stored.</li>
-      <li><strong>Tracking.</strong> Only after you turn on Measure Ads in Settings. The app works the same without it.</li>
+      <li><strong>Tracking.</strong> To measure which ads work. iOS asks once, and only while we use ad measurement. The app works the same without it.</li>
     </ul>
 
     <h2>What the app sends</h2>
@@ -79,7 +79,8 @@
     <h3>App settings from our side</h3>
     <p>The app asks Firebase Remote Config which tour, plans and free limits to show. For this Google gets a random installation identifier, the app and iOS version, your language, country and time zone. This also happens while both switches are off, because the app needs the answer to work as we set it.</p>
     <h3>Ad measurement, only if you allow it</h3>
-    <p>The switch Measure Ads appears in Settings only while we use it. It is off at first. If you turn it on and allow tracking in the question of iOS, the app can tell Meta and TikTok that you finished the tour, saw a page with plans, started a trial or bought a plan. Their software adds details of your iPhone and an advertising identifier. From your IP address they can tell a rough region. The app can also ask Apple whether an Apple ad led to the installation, and keep the numbers of that ad with the usage data. No device that you found, room, photo, note or remembered place is part of this. You can turn it off at any time.</p>
+    <p>We use this only at times. It is off until you allow tracking in the question of iOS. After a yes the app can tell Meta and TikTok that you finished the tour, saw a page with plans, started a trial or bought a plan. Their software adds details of your iPhone and an advertising identifier. From your IP address they can tell a rough region. The app can also ask Apple whether an Apple ad led to the installation, and keep the numbers of that ad with the usage data. No device that you found, room, photo, note or remembered place is part of this.</p>
+    <p>Until you answer, up to 20 of these events can wait on your iPhone, each for up to 7 days. After a yes they are sent. After a no they are deleted. You can turn Measure Ads off or on later in Settings, under Privacy.</p>
     <h3>Purchases</h3>
     <p>Apple handles payment. We do not see your card. The app asks Apple’s system on your iPhone whether you have an active purchase. Apple gives us sales reports that do not identify you.</p>
     <h3>Messages to us</h3>
@@ -105,7 +106,7 @@
     <h2>Who gets your data</h2>
     <ul>
       <li><strong>Google</strong> processes usage data, crash reports, app settings and support mail for us. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
-      <li><strong>Meta and TikTok</strong> get the few events named above, only after you allow ad measurement. They can use them under their own policies: <a href="https://www.facebook.com/privacy/policy/">Meta</a>, <a href="https://www.tiktok.com/legal/privacy-policy">TikTok</a>.</li>
+      <li><strong>Meta and TikTok</strong> get the few events named above, only after you allow tracking in the question of iOS. They can use them under their own policies: <a href="https://www.facebook.com/privacy/policy/">Meta</a>, <a href="https://www.tiktok.com/legal/privacy-policy">TikTok</a>.</li>
       <li><strong>Apple</strong> handles purchases, maps and the answer about Apple ads.</li>
     </ul>
     <p>We do not sell personal data for money. We can disclose data that we have if the law requires it.</p>
